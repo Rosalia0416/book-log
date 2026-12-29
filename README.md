@@ -2,6 +2,8 @@
 
 읽고 싶은 책과 읽는 중인 책, 완독한 책을 기록하는 React 단일 페이지 앱입니다. 책을 등록하고, 조회하고, 수정하고, 삭제할 수 있습니다.
 
+**배포 주소:** https://book-log-kappa.vercel.app
+
 ## 기술 스택
 
 - React 19, JavaScript, Vite 8
