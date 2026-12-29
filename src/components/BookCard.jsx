@@ -10,7 +10,7 @@ export default function BookCard({ book }) {
           <h3 className="font-semibold">{book.title}</h3>
           <p className="text-sm text-gray-500">{book.author}</p>
         </div>
-        <span className="rounded bg-gray-100 px-2 py-0.5 text-xs">{STATUS_LABEL[book.status]}</span>
+        <span className="shrink-0 whitespace-nowrap rounded bg-gray-100 px-2 py-0.5 text-xs">{STATUS_LABEL[book.status]}</span>
       </div>
       {book.rating && <p className="mt-2 text-yellow-500">{'★'.repeat(book.rating)}</p>}
     </Link>

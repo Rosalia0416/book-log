@@ -29,6 +29,8 @@ export async function updateBook(id, book) {
 }
 
 export async function deleteBook(id) {
-  const { error } = await supabase.from('books').delete().eq('id', id)
+  const { data, error } = await supabase.from('books').delete().eq('id', id).select()
   if (error) throw error
+  if (data.length === 0) throw new Error('삭제된 책이 없습니다. 권한을 확인하세요.')
 }
+
